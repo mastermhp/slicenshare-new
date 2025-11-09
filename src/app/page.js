@@ -1,0 +1,24 @@
+"use client"
+import Header from "./components/Header"
+import HeroSection from "./components/HeroSection"
+import TournamentCarousel from "./components/TournamentCarousel"
+import RisingStarsCarousel from "./components/RisingStarsCarousel"
+import UpcomingEvents from "./components/UpcomingEvents"
+import LatestNews from "./components/LatestNews"
+import ContactSection from "./components/ContactSection"
+import Footer from "./components/Footer"
+
+export default function Home() {
+  return (
+    <main className="min-h-screen" style={{ backgroundColor: "#0a0a14" }}>
+      <Header />
+      <HeroSection />
+      <TournamentCarousel />
+      <RisingStarsCarousel />
+      <UpcomingEvents />
+      <LatestNews />
+      <ContactSection />
+      <Footer />
+    </main>
+  )
+}
